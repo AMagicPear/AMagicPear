@@ -2,9 +2,10 @@
 
 # Hi, I'm Perry 👋
 
+*保持好奇，保持天真，持续创造。*
+
 **Digital Media Technology & AI · Soochow University 🎓**
 
-<!-- Social / academic contact row -->
 [![Website](https://img.shields.io/badge/🌐-amagicpear.top-4a9eff?style=flat-square)](https://amagicpear.top)
 [![X / Twitter](https://img.shields.io/badge/𝕏-@AMagicPear-000000?style=flat-square)](https://x.com/AMagicPear)
 [![Bilibili](https://img.shields.io/badge/📺-bilibili-00a1d6?style=flat-square)](https://space.bilibili.com/52833994)
@@ -16,23 +17,23 @@
 
 ---
 
-## 💡 About Me
+## 💡 Research & Focus
 
-I'm a CS student at **Soochow University**. I’m a curious, energetic person who loves exploring, tinkering, and innovating. I stay positive and resilient under pressure, and my biggest strength is learning by doing—adapting fast, enjoying the unknown, and quickly getting up to speed across disciplines.
+Working at the intersection of **music information retrieval** (geometry-aware chord tokenization) and **embodied 3D safety understanding** in 3D Gaussian Splatting scenes — exploring how geometric structure can act as an inductive bias for sequence and vision-language models.
 
-I work at the intersection of **music information retrieval** and **embodied 3D safety understanding**. I am interested in how geometry can become a useful inductive bias for neural sequence and vision-language models. 
+Outside the lab, I learn by shipping things from scratch and trimming away everything that doesn't need to be there.
 
 ---
 
 ## 🔥 Featured Projects
 
-| # | Project | Description | Tech |
-|--:|---------|-------------|------|
-| 1 | [**Echoesphere**](https://github.com/AMagicPear/Echoesphere) | My graduation project — an experimental interactive game where sound shapes the world | ![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white) |
-| 2 | [**echoesphere_agent**](https://github.com/AMagicPear/echoesphere_agent) | AI decision-making agent for exhibition contexts | ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) |
-| 3 | [**echoesphere-communication**](https://github.com/AMagicPear/echoesphere-communication) | Raspberry Pi sensor data collection & LED strip control | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?logo=raspberrypi&logoColor=white) |
-| 4 | [**perry_hermes**](https://github.com/AMagicPear/perry_hermes) | A vibe-coded AI agent in Rust | ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white) |
-| 5 | [**amagicpear.github.io**](https://github.com/AMagicPear/amagicpear.github.io) | My personal homepage | ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?logo=svelte&logoColor=white) |
+| Project | Description | Stack | Stars |
+|---------|-------------|-------|-------|
+| [**pichamber**](https://github.com/AMagicPear/pichamber) | Lightweight browser workspace & GUI for the Pi Coding Agent, with a real shell terminal | `TypeScript` `Vue 3` `Bun` | ![Stars](https://img.shields.io/github/stars/AMagicPear/pichamber?style=flat-square&color=f59e0b) |
+| [**NetEase-Music-GPUI**](https://github.com/AMagicPear/NetEase-Music-GPUI) | Pixel-aligned native NetEase Music desktop client written purely in Rust with GPUI Fast | `Rust` `GPUI` | ![Stars](https://img.shields.io/github/stars/AMagicPear/NetEase-Music-GPUI?style=flat-square&color=f59e0b) |
+| [**PCL.Proto**](https://github.com/PCL-Community/PCL.Proto) | Standardized UI & cross-platform desktop prototype for PCL launcher branches ([live preview](https://amagicpear.top/PCL.Proto/)) | `Rust` `Tauri` `Vue 3` | ![Stars](https://img.shields.io/github/stars/PCL-Community/PCL.Proto?style=flat-square&color=f59e0b) |
+| [**Chord-GPT**](https://github.com/AMagicPear/Chord-GPT) | Transformer-based chord progression generation experiments | `Python` `PyTorch` | ![Stars](https://img.shields.io/github/stars/AMagicPear/Chord-GPT?style=flat-square&color=f59e0b) |
+| [**Echoesphere**](https://github.com/AMagicPear/Echoesphere) | Experimental interactive game where sound shapes the world *(undergraduate thesis)* | `C#` `Unity` | ![Stars](https://img.shields.io/github/stars/AMagicPear/Echoesphere?style=flat-square&color=f59e0b) |
 
 ---
 
@@ -40,35 +41,14 @@ I work at the intersection of **music information retrieval** and **embodied 3D 
 
 | Domain | Stack |
 |:--|:--|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?logo=c%2B%2B&logoColor=white) |
-| **Frameworks** | ![Unity](https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white) ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?logo=svelte&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-FFC131?logo=tauri&logoColor=black) ![LangChain](https://img.shields.io/badge/🦜_LangChain-1C3C3C?logo=langchain&logoColor=white) |
-| **AI / ML** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097B2?logo=mediapipe&logoColor=white) |
-| **Music** | ![Ableton](https://img.shields.io/badge/Ableton%20Live-000000?logo=abletonlive&logoColor=white) |
-| **Design** | ![Blender](https://img.shields.io/badge/Blender-F5792A?logo=blender&logoColor=white) ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?logo=adobephotoshop&logoColor=white) |
-| **Infra** | ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?logo=raspberrypi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?logo=webassembly&logoColor=white) |
+| **Languages** | ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| **Desktop & Web** | ![GPUI](https://img.shields.io/badge/GPUI-DEA584?style=flat-square&logoColor=black) ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white) ![Vue 3](https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white) |
+| **AI / ML** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097B2?style=flat-square&logo=mediapipe&logoColor=white) |
+| **Game & Creative** | ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white) ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white) ![Ableton Live](https://img.shields.io/badge/Ableton_Live-000000?style=flat-square&logo=abletonlive&logoColor=white) |
+| **Infra & Runtime** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white) |
 
 ---
 
-## 🌱 What I'm Working On
-
-- Exploring **chord progression generation** with geometry-aware tokenisation
-- Exploring **3D safety understanding** in 3D Gaussian Splatting scenes
-- Building **multimodal interaction** systems (vision + language + hardware)
-- Learning **Rust** for systems-level performance
-- Making **LLM-powered tools** that simplify real-world workflows
-
----
-
-## 💭 Random Thoughts
-
-> "The best code is the code that doesn't exist — but if it must exist, make it minimal."
-
-I'm not trying to write the most code. I'm trying to write the **least** code that does the **most**. Every refactor, every optimization, every architectural decision starts with one question: *can this be simpler?*
-
----
-
-<div align="center">
-
-*Built with ❤️ and minimal lines of code*
-
-</div>
+> *"The reasonable man adapts himself to the world; the unreasonable one persists in trying to adapt the world to himself. Therefore, all progress depends on the unreasonable man."*
+>
+> — George Bernard Shaw, *Man and Superman*
